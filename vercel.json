@@ -1,0 +1,12 @@
+{
+  "routes": [
+    {
+      "src": "/api/proxy",
+      "dest": "/api/proxy"
+    },
+    {
+      "src": "/(.*)",
+      "dest": "/api/proxy?path=$1"
+    }
+  ]
+}
